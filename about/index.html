@@ -33,28 +33,38 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 .hv1:hover{color: #e0785c;}
 .hv2:hover{background: #ecd3ae;}
 .hv3:hover{background: #fbf7ee; color: #2a2622;}
-.hv4:hover{background: #fbf7ee;}
-.hv5:hover{background: #3a342e;}
-.hv6:hover{background: #e0785c; border-color: #e0785c;}
-.hv7:hover{background: #2a2622;}
-.hv8:hover{background: #f3e3c6;}
-.hv9:hover{background: #fff; box-shadow: 3px 3px 0 #2a2622;}
-.hv10:hover{color: #e0785c; border-color: #e0785c;}
-.hv11:hover{background: #2a2622; color: #fbf7ee;}
-.hv12:hover{background: #e0785c;}
-.hv13:hover{background: #e0785c; border-color: #e0785c; box-shadow: 5px 6px 0 #2a2622;}
-.hv14:hover{background: #eaf0fb; color: #1b2440;}
-.hv15:hover{background: #eaf0fb; border-color: #eaf0fb;}
-.hv16:hover{background: #fbf7ee; color: #2a2622; border-color: #fbf7ee;}
+.hv4:hover{background: #ffd27a;}
+.hv5:hover{background: #2a2622; color: #fbf7ee;}
+.hv6:hover{background: #3a342e;}
+.hv7:hover{background: #e0785c; border-color: #e0785c;}
+.hv8:hover{background: #fbf7ee;}
+.hv9:hover{background: #2a2622;}
+.hv10:hover{background: #f3e3c6;}
+.hv11:hover{background: #fff; box-shadow: 3px 3px 0 #2a2622;}
+.hv12:hover{color: #e0785c; border-color: #e0785c;}
+.hv13:hover{background: #e0785c;}
+.hv14:hover{background: #e0785c; border-color: #e0785c; box-shadow: 5px 6px 0 #2a2622;}
+.hv15:hover{background: #eaf0fb; color: #1b2440;}
+.hv16:hover{background: #eaf0fb; border-color: #eaf0fb;}
+.hv17:hover{background: #fbf7ee; color: #2a2622; border-color: #fbf7ee;}
 .af1::after{content: ''; position: absolute; left: -3px; right: -3px; top: 52%; height: 3px; border-radius: 2px; background: #c8392b; transform: rotate(-16deg);}</style><script src="https://assets.moonbase.sh/storefront/moonbase.js"></script></head><body><div style="min-height: 100vh; display: flex; flex-direction: column; font-family: 'Patrick Hand', cursive; color: #2a2622; background: #fbf7ee;">
 
   
-    <div style="background: #f0c25c; color: #2a2622; border-bottom: 2.5px solid #2a2622; padding: 9px 16px; font-family: 'Patrick Hand SC', cursive; font-size: 15px; letter-spacing: .12em; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; text-align: center;"><span style="display: inline-block; padding: 2px 10px; background: #b6c8e6; color: #2a2622; border: 2px solid #2a2622; transform: rotate(-2deg); white-space: nowrap;">WINTER SALE</span><span class="pb-long">EVERY PLUGIN FOR $135. RENT-TO-OWN: PAY MONTHLY AND IT’S YOURS FOREVER AFTER YOUR LAST PAYMENT. NO CODE NEEDED.</span><span class="pb-short">EVERY PLUGIN FOR $135. OR RENT-TO-OWN.</span></div>
+    <div style="background: #f0c25c; color: #2a2622; border-bottom: 2.5px solid #2a2622; padding: 9px 16px; font-family: 'Patrick Hand SC', cursive; font-size: 15px; letter-spacing: .12em; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; text-align: center;"><span style="display: inline-block; padding: 2px 10px; background: #4a6aa0; color: #fbf7ee; border: 2px solid #2a2622; transform: rotate(-2deg); white-space: nowrap;">WINTER SALE</span><span class="pb-long">EVERY PLUGIN FOR $99. RENT-TO-OWN: PAY MONTHLY AND IT’S YOURS FOREVER AFTER YOUR LAST PAYMENT. NO CODE NEEDED.</span><span class="pb-short">EVERY PLUGIN FOR $99. OR RENT-TO-OWN.</span></div>
   
 
   <style>
     .pb-burger, .pb-mnav, .pb-buybar, .pb-buyspace, .pb-short { display: none; }
+    /* the plugin players bring their own link colors; keep the site's dark links and orange hover everywhere */
+    body a { color: #2a2622; } body a:hover { color: #e0785c; }
+    .pb-flake { animation-name: pb-flake; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+    .pb-fm { display: none; }
+    @keyframes pb-flake { 0%, 100% { translate: 0 0; rotate: 0deg; } 50% { translate: 0 9px; rotate: 14deg; } }
+    @media (prefers-reduced-motion: reduce) { .pb-flake { animation: none; } }
+    @media (max-width: 560px) { .pb-bagel-badge { width: 64px !important; height: 64px !important; top: -18px !important; right: -10px !important; } .pb-bagel-badge > span:first-child { font-size: 24px !important; } .pb-bagel-name { padding-right: 34px; } }
     @media (max-width: 760px) {
+      .pb-fd { display: none; }
+      .pb-fm { display: block; }
       .pb-desk-nav { display: none !important; }
       .pb-burger { display: flex !important; }
       .pb-mnav { display: flex !important; }
@@ -155,7 +165,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
             <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3a342e; text-wrap: pretty;">Every plugin runs right in your browser, so you can hear it before you download anything. I hope they make your sessions as fun as they’ve made mine.</p>
             <div style="font-family: 'Caveat Brush', cursive; font-size: 52px; line-height: 1; color: #2a2622; transform: rotate(-3deg); transform-origin: left center; margin-top: 4px;">Justin</div>
             <div style="display: flex; margin-top: 12px;">
-              <a href="/plugins/" style="padding: 14px 26px; background: #2a2622; color: #fbf7ee; border: 3px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 18px; letter-spacing: .12em; box-shadow: 5px 6px 0 #e0785c;" class="hv13">SEE THE PLUGINS</a>
+              <a href="/plugins/" style="padding: 14px 26px; background: #2a2622; color: #fbf7ee; border: 3px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 18px; letter-spacing: .12em; box-shadow: 5px 6px 0 #e0785c;" class="hv14">SEE THE PLUGINS</a>
             </div>
           </div>
         </div>
@@ -176,7 +186,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
         <div style="font-size: 17px; line-height: 1.4; color: #4a443d; text-wrap: pretty;">New plugins, updates, and the occasional discount for people on the list. One email a month, tops.</div>
       </div>
       <div style="display: flex; gap: 0; flex: 1 1 320px; max-width: 460px;">
-        <form onsubmit="PB.subscribe(event, this)" style="display: contents;"><input type="email" name="email" placeholder="you@studio.com" autocomplete="email" required style="flex: 1; min-width: 0; padding: 12px 14px; border: 2.5px solid #2a2622; border-right: none; background: #fbf7ee; font-size: 18px; color: #2a2622; outline: none;"><button type="submit" style="padding: 12px 22px; background: #2a2622; color: #fbf7ee; border: 2.5px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 16px; letter-spacing: .12em; cursor: pointer; user-select: none; white-space: nowrap;" class="hv6">SIGN UP</button></form>
+        <form onsubmit="PB.subscribe(event, this)" style="display: contents;"><input type="email" name="email" placeholder="you@studio.com" autocomplete="email" required style="flex: 1; min-width: 0; padding: 12px 14px; border: 2.5px solid #2a2622; border-right: none; background: #fbf7ee; font-size: 18px; color: #2a2622; outline: none;"><button type="submit" style="padding: 12px 22px; background: #2a2622; color: #fbf7ee; border: 2.5px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 16px; letter-spacing: .12em; cursor: pointer; user-select: none; white-space: nowrap;" class="hv7">SIGN UP</button></form>
       </div>
     </div>
   </section>
@@ -185,19 +195,11 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 
   <footer style="background: #2a2622; color: #fbf7ee; border-top: 3px solid #2a2622;">
     <div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(calc(25% - 30px), calc((760px - 100%) * 999), 100%), 1fr)); gap: 40px;">
-      <div style="display: flex; flex-direction: column; gap: 14px; grid-column: 1 / -1; max-width: 520px;">
-        <div style="display: flex; align-items: center; gap: 12px;">
-          <img src="/assets/pizza-bagel-transparent-1280.png" alt="" style="width: 54px; height: 54px; display: block;">
-          <a href="/about/" style="font-family: 'Caveat Brush', cursive; font-size: 30px; line-height: 1; white-space: nowrap; color: #fbf7ee;" class="hv1">About me</a>
-        </div>
-        <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #d9d0c0; max-width: 460px; text-wrap: pretty;">I’m Justin Gammella, a platinum-selling producer, vocal producer and songwriter in Los Angeles. Pizza Bagel Plugins is me building the handful of tools I actually reach for in every session and shipping them one at a time.</p>
-      </div>
       <div style="display: flex; flex-direction: column; gap: 10px; font-family: 'Patrick Hand SC', cursive; font-size: 15px; letter-spacing: .12em;">
         <div style="font-size: 12px; letter-spacing: .18em; color: #8a8378; margin-bottom: 4px;">INFO</div>
         <a href="/faq/" style="color: #fbf7ee;" class="hv1">FAQ</a>
         <a href="/contact/" style="color: #fbf7ee;" class="hv1">CONTACT US</a>
         <a href="/privacy/" style="color: #fbf7ee;" class="hv1">PRIVACY POLICY</a>
-        <a href="/rules/" style="color: #fbf7ee;" class="hv1">PROMO RULES</a>
         <a href="#" onclick="PBC.open(event)" style="color: #fbf7ee;" class="hv1">COOKIE SETTINGS</a>
         <a href="/eula/" style="color: #fbf7ee;" class="hv1">LICENSE AGREEMENT</a>
       </div>
@@ -219,7 +221,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 <template id="pbs-closed">
     <div onclick="PBS.close(event)" style="position: fixed; inset: 0; z-index: 60; background: rgba(42,38,34,.74); display: grid; place-items: center; padding: 24px 16px; overflow: auto; font-family: 'Patrick Hand', cursive; color: #2a2622;">
       <div onclick="event.stopPropagation()" style="position: relative; width: min(100%, 440px); background: #fbf7ee; border: 3px solid #2a2622; box-shadow: 8px 9px 0 #2a2622; transform: rotate(-1.2deg); padding: 30px 26px 24px; display: flex; flex-direction: column; gap: 18px;">
-        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv12">×</div>
+        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv13">×</div>
 
         
           <div style="display: flex; flex-direction: column; gap: 6px;">
@@ -255,7 +257,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 <template id="pbs-closed-salt">
     <div onclick="PBS.close(event)" style="position: fixed; inset: 0; z-index: 60; background: rgba(42,38,34,.74); display: grid; place-items: center; padding: 24px 16px; overflow: auto; font-family: 'Patrick Hand', cursive; color: #2a2622;">
       <div onclick="event.stopPropagation()" style="position: relative; width: min(100%, 440px); background: #fbf7ee; border: 3px solid #2a2622; box-shadow: 8px 9px 0 #2a2622; transform: rotate(-1.2deg); padding: 30px 26px 24px; display: flex; flex-direction: column; gap: 18px;">
-        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv12">×</div>
+        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv13">×</div>
 
         
           <div style="display: flex; flex-direction: column; gap: 6px;">
@@ -292,7 +294,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 <template id="pbs-closed-bagel">
     <div onclick="PBS.close(event)" style="position: fixed; inset: 0; z-index: 60; background: rgba(42,38,34,.74); display: grid; place-items: center; padding: 24px 16px; overflow: auto; font-family: 'Patrick Hand', cursive; color: #2a2622;">
       <div onclick="event.stopPropagation()" style="position: relative; width: min(100%, 440px); background: #fbf7ee; border: 3px solid #2a2622; box-shadow: 8px 9px 0 #2a2622; transform: rotate(-1.2deg); padding: 30px 26px 24px; display: flex; flex-direction: column; gap: 18px;">
-        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv12">×</div>
+        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv13">×</div>
 
         
           <div style="display: flex; flex-direction: column; gap: 6px;">
@@ -330,7 +332,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 <template id="pbs-won-10">
     <div onclick="PBS.close(event)" style="position: fixed; inset: 0; z-index: 60; background: rgba(42,38,34,.74); display: grid; place-items: center; padding: 24px 16px; overflow: auto; font-family: 'Patrick Hand', cursive; color: #2a2622;">
       <div onclick="event.stopPropagation()" style="position: relative; width: min(100%, 440px); background: #fbf7ee; border: 3px solid #2a2622; box-shadow: 8px 9px 0 #2a2622; transform: rotate(-1.2deg); padding: 30px 26px 24px; display: flex; flex-direction: column; gap: 18px;">
-        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv12">×</div>
+        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv13">×</div>
 
         
 
@@ -342,7 +344,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
           <div data-scratch-code style="padding: 18px 16px; border: 3px dashed #2a2622; background: #ecd3ae; text-align: center; font-family: 'Patrick Hand SC', cursive; font-size: 34px; letter-spacing: .16em; line-height: 1; user-select: all; overflow-wrap: anywhere;">__CODE__</div>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
             <a href="#" data-scratch-copy style="flex: 1 1 140px; text-align: center; padding: 14px 18px; background: #fbf7ee; color: #2a2622; border: 2.5px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv2">COPY CODE</a>
-            <a href="/plugins/" style="flex: 1 1 140px; text-align: center; padding: 14px 18px; background: #2a2622; color: #fbf7ee; border: 2.5px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv6">SHOP THE SALE</a>
+            <a href="/plugins/" style="flex: 1 1 140px; text-align: center; padding: 14px 18px; background: #2a2622; color: #fbf7ee; border: 2.5px solid #2a2622; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv7">SHOP THE SALE</a>
           </div>
           <div style="font-size: 15px; line-height: 1.45; color: #6b645b;">Enter the code at checkout. Good for 7 days.</div>
         
@@ -356,7 +358,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 <template id="pbs-won-salt">
     <div onclick="PBS.close(event)" style="position: fixed; inset: 0; z-index: 60; background: rgba(42,38,34,.74); display: grid; place-items: center; padding: 24px 16px; overflow: auto; font-family: 'Patrick Hand', cursive; color: #2a2622;">
       <div onclick="event.stopPropagation()" style="position: relative; width: min(100%, 440px); background: #fbf7ee; border: 3px solid #2a2622; box-shadow: 8px 9px 0 #2a2622; transform: rotate(-1.2deg); padding: 30px 26px 24px; display: flex; flex-direction: column; gap: 18px;">
-        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv12">×</div>
+        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv13">×</div>
 
         
 
@@ -372,8 +374,8 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
             <div style="display: flex; flex-direction: column; gap: 8px;"><div style="font-family: 'Patrick Hand SC', cursive; font-size: 13px; letter-spacing: .18em; line-height: 1; color: #f0c25c;">YOUR VOUCHER CODE</div>
             <div data-scratch-code style="padding: 18px 16px; border: 3px dashed #f0c25c; background: #eaf0fb; color: #1b2440; text-align: center; font-family: 'Patrick Hand SC', cursive; font-size: 34px; letter-spacing: .16em; line-height: 1; user-select: all; overflow-wrap: anywhere;">__CODE__</div></div>
             <div style="display: flex; flex-direction: column; gap: 12px;">
-              <a href="#" data-scratch-copy style="text-align: center; padding: 14px 18px; background: transparent; color: #eaf0fb; border: 2.5px solid #eaf0fb; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv14">COPY CODE</a>
-              <a href="https://pizza-bagel-plugins.moonbase.sh/redeem?code=__CODE__" target="_blank" rel="noopener" style="text-align: center; padding: 14px 18px; background: #f0c25c; color: #1b2440; border: 2.5px solid #f0c25c; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv15">CLAIM YOUR FREE SALT</a>
+              <a href="#" data-scratch-copy style="text-align: center; padding: 14px 18px; background: transparent; color: #eaf0fb; border: 2.5px solid #eaf0fb; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv15">COPY CODE</a>
+              <a href="https://pizza-bagel-plugins.moonbase.sh/redeem?code=__CODE__" target="_blank" rel="noopener" style="text-align: center; padding: 14px 18px; background: #f0c25c; color: #1b2440; border: 2.5px solid #f0c25c; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv16">CLAIM YOUR FREE SALT</a>
             </div>
             <div style="font-size: 15px; line-height: 1.45; color: #a9bce0;">Sign in or create a free account on the next page and it lands in your account with the download and license.</div>
           </div>
@@ -386,7 +388,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
 <template id="pbs-won-bagel">
     <div onclick="PBS.close(event)" style="position: fixed; inset: 0; z-index: 60; background: rgba(42,38,34,.74); display: grid; place-items: center; padding: 24px 16px; overflow: auto; font-family: 'Patrick Hand', cursive; color: #2a2622;">
       <div onclick="event.stopPropagation()" style="position: relative; width: min(100%, 440px); background: #fbf7ee; border: 3px solid #2a2622; box-shadow: 8px 9px 0 #2a2622; transform: rotate(-1.2deg); padding: 30px 26px 24px; display: flex; flex-direction: column; gap: 18px;">
-        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv12">×</div>
+        <div onclick="PBS.close(event)" aria-label="Close" style="position: absolute; top: clamp(-18px, calc(472px - 100vw), -14px); right: clamp(-18px, calc(472px - 100vw), -6px); width: 44px; height: 44px; border-radius: 50%; background: #2a2622; color: #fbf7ee; border: 3px solid #fbf7ee; display: grid; place-items: center; font-family: 'Patrick Hand SC', cursive; font-size: 24px; line-height: 1; cursor: pointer; user-select: none; z-index: 2;" class="hv13">×</div>
 
         
 
@@ -407,7 +409,7 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
             <div data-scratch-code style="position: relative; padding: 18px 16px; border: 3px dashed #fbf7ee; background: #fbf7ee; color: #2a2622; text-align: center; font-family: 'Patrick Hand SC', cursive; font-size: 34px; letter-spacing: .16em; line-height: 1; user-select: all; overflow-wrap: anywhere;">__CODE__</div></div>
             <div style="position: relative; display: flex; flex-direction: column; gap: 12px;">
               <a href="#" data-scratch-copy style="text-align: center; padding: 14px 18px; background: transparent; color: #fbf7ee; border: 2.5px solid #fbf7ee; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv3">COPY CODE</a>
-              <a href="https://pizza-bagel-plugins.moonbase.sh/redeem?code=__CODE__" target="_blank" rel="noopener" style="text-align: center; padding: 14px 18px; background: #e0785c; color: #fbf7ee; border: 2.5px solid #e0785c; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv16">CLAIM YOUR FREE EVERYTHING BAGEL</a>
+              <a href="https://pizza-bagel-plugins.moonbase.sh/redeem?code=__CODE__" target="_blank" rel="noopener" style="text-align: center; padding: 14px 18px; background: #e0785c; color: #fbf7ee; border: 2.5px solid #e0785c; font-family: 'Patrick Hand SC', cursive; font-size: 17px; letter-spacing: .12em; white-space: nowrap;" class="hv17">CLAIM YOUR FREE EVERYTHING BAGEL</a>
             </div>
             <div style="position: relative; font-size: 15px; line-height: 1.45; color: #d9d0c0;">Sign in or create a free account on the next page and it lands in your account with the download and license.</div>
           </div>
@@ -460,7 +462,7 @@ window.PB = {
                   + '\x26body=' + encodeURIComponent(body);
   }
 };
-window.addEventListener('message', function(e){ var d=e.data; if(d){ if(d.type==='pbp-height'){ var f=document.querySelector('iframe.pbp-demo'); if(f){ if(f.src.indexOf(e.origin)===0){ f.style.height=Math.ceil(d.height)+'px'; } } } } });
+window.addEventListener('message', function(e){ var d=e.data; if(d){ if(d.type==='pbp-height'){ document.querySelectorAll('iframe.pbp-demo').forEach(function(f){ if(f.contentWindow===e.source){ f.style.height=Math.ceil(d.height)+'px'; } }); } } });
 PB.boot();
 </script>
 
@@ -688,6 +690,47 @@ window.PBQ = (function () {
     grid.scrollLeft = next * w;
   }
   return { step: step, pq: pq };
+})();
+</script>
+
+<script>
+window.PBT = (function () {
+  var at = 0;
+  function tabs() { return document.querySelectorAll('[data-bagel-tab]'); }
+  function one(a) { return document.querySelector('[data-try-' + a + ']'); }
+  function go(k) {
+    var t = tabs(), n = t.length; if (!n) return;
+    k = (k + n) % n; if (k === at) return;
+    document.querySelectorAll('[data-try-slot]').forEach(function (s, i) {
+      var f = s.querySelector('iframe'), c = f.cloneNode(false), url = f.getAttribute('data-src') || f.getAttribute('src');
+      c.setAttribute('data-src', url); c.removeAttribute('src'); c.style.height = '720px';
+      if (i === k) { c.setAttribute('src', url); c.removeAttribute('loading'); }
+      f.parentNode.replaceChild(c, f);   // a fresh node: the old player stops and unloads
+      s.style.display = i === k ? 'flex' : 'none';
+    });
+    at = k;
+    t.forEach(function (x, i) { x.style.background = i === k ? '#2a2622' : '#fbf7ee'; x.style.color = i === k ? '#fbf7ee' : '#2a2622'; });
+    var d = t[k].dataset, row = t[k].parentElement;
+    one('name').textContent = d.name; one('tag').textContent = d.tag; one('count').textContent = (k + 1) + ' / ' + n;
+    var m = one('more'); m.href = d.href; m.textContent = 'MORE ON ' + d.name + ' →';
+    row.scrollTo({ left: t[k].offsetLeft - (row.clientWidth - t[k].offsetWidth) / 2, behavior: 'smooth' });
+  }
+  function step(dir) { go(at + dir); }
+  window.addEventListener('message', function (e) {
+    var d = e.data; if (!d) return; if (d.type !== 'pbp-swipe') return;
+    document.querySelectorAll('[data-try-slot] iframe').forEach(function (f) { if (f.contentWindow === e.source) step(d.dir < 0 ? -1 : 1); });
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var box = document.querySelector('[data-try-box]'), s = null; if (!box) return;
+    box.addEventListener('touchstart', function (e) { var t = e.touches[0]; s = { x: t.clientX, y: t.clientY }; }, { passive: true });
+    box.addEventListener('touchend', function (e) {
+      var t = e.changedTouches[0], a = s; s = null; if (!a) return;
+      var dx = t.clientX - a.x, dy = t.clientY - a.y;
+      if (Math.abs(dx) > 70) if (Math.abs(dx) > Math.abs(dy) * 2) step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    tabs().forEach(function (t) { t.addEventListener('keydown', function (e) { if (e.key === 'Enter') t.click(); }); });
+  });
+  return { go: go, step: step };
 })();
 </script>
 </body></html>

@@ -1,4 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Plugins · Pizza Bagel Plugins</title><link rel="canonical" href="https://pizzabagelplugins.com/plugins/"><link rel="icon" type="image/png" sizes="192x192" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="description" content="Plugins built by a producer for a quick and modern workflow. JJG Vocals, JJG Drive, Microwave, Salt and Schmear, from platinum-selling producer Justin Gammella."><meta property="og:type" content="website"><meta property="og:site_name" content="Pizza Bagel Plugins"><meta property="og:title" content="Plugins · Pizza Bagel Plugins"><meta property="og:description" content="Plugins built by a producer for a quick and modern workflow. JJG Vocals, JJG Drive, Microwave, Salt and Schmear, from platinum-selling producer Justin Gammella."><meta property="og:url" content="https://pizzabagelplugins.com/plugins/"><meta property="og:image" content="https://pizzabagelplugins.com/assets/pizza-bagel-five-2200.png"><meta name="twitter:card" content="summary_large_image"><link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Patrick+Hand+SC&family=Patrick+Hand&display=swap" rel="stylesheet"><style>
+/* 2026-12-02: Design runs the plugin pages' players at 75% of their column. Between phone and desktop width that column
+   is narrow (Salt and Schmear came out 272px wide at 820), so give them floors: Design's own strip minimums for JJG
+   Vocals and JJG Drive, and the desktop width for the rest. min(..., 100%) never overflows the column. */
+@media (min-width: 761px) {
+  .pb-player { min-width: min(402px, 100%); }
+  .pb-player:has(iframe[title^="JJG Vocals"]) { min-width: min(700px, 100%); }
+  .pb-player:has(iframe[title^="JJG Drive"]) { min-width: min(660px, 100%); }
+}
 .pb-mnav.pb-mnav-closed { display: none !important; }   /* 2026-11-15: phone menu starts closed (burger toggles) */
 /* 2026-11-15: the canvas puts the phone menu inside the no-wrap header row, where it opens sideways off
    the screen; drop it down under the header instead */
@@ -55,6 +63,8 @@ h1[style*="font-weight: 400; white-space: nowrap"] { white-space: normal !import
     .pb-burger, .pb-mnav, .pb-buybar, .pb-buyspace, .pb-short { display: none; }
     /* the plugin players bring their own link colors; keep the site's dark links and orange hover everywhere */
     body a { color: #2a2622; } body a:hover { color: #e0785c; }
+    /* the live players run at 75% width on desktop; phones keep the full width */
+    @media (min-width: 761px) { .pb-player { width: 75% !important; margin-left: auto; margin-right: auto; } .pb-strip .pb-player { width: 90% !important; } }
     .pb-flake { animation-name: pb-flake; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
     .pb-fm { display: none; }
     @keyframes pb-flake { 0%, 100% { translate: 0 0; rotate: 0deg; } 50% { translate: 0 9px; rotate: 14deg; } }
@@ -899,7 +909,7 @@ window.PBT = (function () {
     at = k;
     t.forEach(function (x, i) { x.style.background = i === k ? '#2a2622' : '#fbf7ee'; x.style.color = i === k ? '#fbf7ee' : '#2a2622'; });
     var d = t[k].dataset, row = t[k].parentElement;
-    one('name').textContent = d.name; one('tag').textContent = d.tag; one('count').textContent = (k + 1) + ' / ' + n;
+    if (one('name')) one('name').textContent = d.name; if (one('tag')) one('tag').textContent = d.tag; one('count').textContent = (k + 1) + ' / ' + n;
     var m = one('more'); m.href = d.href; m.textContent = 'MORE ON ' + d.name + ' →';
     row.scrollTo({ left: t[k].offsetLeft - (row.clientWidth - t[k].offsetWidth) / 2, behavior: 'smooth' });
   }
@@ -910,7 +920,11 @@ window.PBT = (function () {
   });
   document.addEventListener('DOMContentLoaded', function () {
     var box = document.querySelector('[data-try-box]'), s = null; if (!box) return;
-    box.addEventListener('touchstart', function (e) { var t = e.touches[0]; s = { x: t.clientX, y: t.clientY }; }, { passive: true });
+    box.addEventListener('touchstart', function (e) {
+      s = null;   // a drag that starts on the tab row (it scrolls sideways itself) is left to it, as in the canvas
+      for (var n = e.target; n !== box; n = n.parentElement) { if (n.scrollWidth > n.clientWidth + 2) if (/(auto|scroll)/.test(getComputedStyle(n).overflowX)) return; }
+      var t = e.touches[0]; s = { x: t.clientX, y: t.clientY };
+    }, { passive: true });
     box.addEventListener('touchend', function (e) {
       var t = e.changedTouches[0], a = s; s = null; if (!a) return;
       var dx = t.clientX - a.x, dy = t.clientY - a.y;
